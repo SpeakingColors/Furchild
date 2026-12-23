@@ -19,7 +19,7 @@ rows = [
  ('Bypass', R('bBypass'), tips['bBypass'] + ' Switching is crossfaded over about 10 ms, no clicks. Shortcut B.', 'on / off', 'off'),
  ('Guide', R('bGuide'), tips['bGuide'], '', ''),
  ('Settings', R('bSettings'), tips['bSettings'] + ' Looks: C charcoal (default), A neon navy, B purple soda pop.', '', 'Look C, bubbles on'),
- ('About & Support', R('bAbout'), tips['bAbout'] + ' Optional Ko-fi link.', '', ''),
+ ('About & Support', R('bAbout'), tips['bAbout'] + ' Optional Ko-fi link, plus the Open Studio 87 Gear Updater and Open on GitHub buttons.', '', ''),
  ('Needle meters', R('cvDialA'), tips['cvDialA'], 'Reduce 0 to 20 dB; Level -30 to +3 dB', ''),
  ('Transfer curve', R('cvCurve'), tips['cvCurve'], '-60 to +6 dB in, -60 to +18 dB out', ''),
  ('Gain reduction history', R('cvHist'), tips['cvHist'], '0 to 30 dB, 6 s', ''),
