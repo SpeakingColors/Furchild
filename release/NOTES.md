@@ -7,3 +7,5 @@ Free and open source stereo tube style limiting compressor, by Studio 87 (VST3 a
 No sound changes; your presets and projects load as before.
 
 One zip, everything works offline: Windows installer, macOS installer, Linux installer, the PDF manual and INSTALL.txt. The installers are not signed, so Windows and macOS warn once; INSTALL.txt shows the clicks.
+
+**Good to know:** the sound is measured and tested by numbers, not tuned by ear yet. It has not been compared by ear with the hardware it is inspired by. The installers and the plugin have been run on build machines only, not yet by hand on many computers or in every DAW. Please report anything odd on GitHub.
