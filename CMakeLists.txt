@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites the version below from the release tag so menu, installer and release agree.
-project(Furchild VERSION 0.1.1)
+project(Furchild VERSION 0.1.2)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -27,6 +27,7 @@ juce_add_binary_data(FurAssets SOURCES
 set_target_properties(FurAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 juce_add_plugin(Furchild
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/furchild-512.png" ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/furchild-256.png"
     COMPANY_NAME "Studio 87"
     PLUGIN_MANUFACTURER_CODE Stu8
     PLUGIN_CODE Furc

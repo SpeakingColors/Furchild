@@ -8,7 +8,7 @@ A free, open source, cat-themed take on a classic stereo variable-mu tube limiti
 <p align="center"><sub>The real plugin window, rendered by the plugin itself.</sub></p>
 
 ## Status
-Pre-release test build (v0.1.1). The plugin is built from the approved mockup. CI builds it on Linux, Windows and macOS and runs the DSP tests and pluginval (strictness 5) on Linux. Not yet checked: real Windows and macOS hosts, a real Flatpak DAW, and listening tests against the hardware it is inspired by. See [ROADMAP.md](ROADMAP.md).
+The plugin is built from the approved mockup. CI builds it on Linux, Windows and macOS and runs the DSP tests and pluginval (strictness 5) on Linux. Not yet checked: real Windows and macOS hosts, a real Flatpak DAW, and listening tests against the hardware it is inspired by. See [ROADMAP.md](ROADMAP.md).
 
 ## Download
 Get the single zip from the [Releases page](https://github.com/SpeakingColors/Furchild/releases). It holds a Windows installer (with uninstaller), a macOS installer (with an Uninstall app), a Linux Flatpak extension and plain .vst3 tarball, the PDF manual, INSTALL.txt, LICENSE and SHA256SUMS. Everything works offline.

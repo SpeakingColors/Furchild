@@ -6,7 +6,7 @@ struct Txt { const char* s; Rc r; float size; float spacing; };
 struct KnobCell { Rc label; Rc knob; Rc value; Rc ends[2]; bool hasEnds; float labelSize; float labelSpacing; };
 struct Row { const char* s; bool bold; float x, y, w, h; };
 struct Led { float cx, cy; int value; };
-constexpr int W = 1200, H = 574;
+constexpr int W = 1200, H = 548;      // the footer strip of the first mockups (26 px) is left out
 constexpr Rc cheekL = { 0.0f, 0.0f, 52.0f, 574.0f };
 constexpr Rc cheekR = { 1148.0f, 0.0f, 52.0f, 574.0f };
 constexpr Rc hdr = { 52.0f, 0.0f, 1096.0f, 46.0f };

@@ -35,6 +35,6 @@ Your saved presets (kept on remove unless you choose to delete them)
   Linux   : ~/.local/share/Studio 87/Furchild/presets  (a Flatpak DAW keeps its own copy under ~/.var/app/<DAW id>/data/)
 
 Latency: the plugin reports 16 samples at 44.1 and 48 kHz (its 2x oversampled tube stage) and 0 at 88.2 kHz and above.
-This is a test build: it has not been checked on real Windows, macOS or Flatpak machines yet.
+It has not been checked on real Windows, macOS or Flatpak machines yet.
 
 Manual: Furchild-manual.pdf. Checksums: SHA256SUMS. Licence: AGPL-3.0-or-later (see LICENSE).
