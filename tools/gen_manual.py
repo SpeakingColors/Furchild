@@ -5,7 +5,7 @@ Needs Pillow. Usage: gen_manual.py [version]"""
 import json, html, sys, os
 from PIL import Image, ImageDraw, ImageFont
 
-ver = sys.argv[1] if len(sys.argv) > 1 else '0.1.0'
+ver = sys.argv[1] if len(sys.argv) > 1 else '0.1.1'
 L = json.load(open('docs/mockup/layout.json'))
 shot = Image.open('docs/screenshot.png').convert('RGB')
 S = shot.width / 1200.0

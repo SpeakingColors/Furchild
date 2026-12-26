@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites the version below from the release tag so menu, installer and release agree.
-project(Furchild VERSION 0.1.0)
+project(Furchild VERSION 0.1.1)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -71,6 +71,6 @@ if(FUR_BUILD_SNAPSHOT)
     juce_add_console_app(FurSnapshot PRODUCT_NAME "FurSnapshot")
     target_sources(FurSnapshot PRIVATE tools/snapshot.cpp ${FUR_SOURCES})
     target_compile_definitions(FurSnapshot PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0
-        JUCE_STANDALONE_APPLICATION=1 JUCE_MODAL_LOOPS_PERMITTED=1 JucePlugin_Name="Furchild" JucePlugin_VersionString="0.1.0")
+        JUCE_STANDALONE_APPLICATION=1 JUCE_MODAL_LOOPS_PERMITTED=1 JucePlugin_Name="Furchild" JucePlugin_VersionString="0.1.1")
     target_link_libraries(FurSnapshot PRIVATE FurAssets juce::juce_audio_utils juce::juce_recommended_config_flags)
 endif()
